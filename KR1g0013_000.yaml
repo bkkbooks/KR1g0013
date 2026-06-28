@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR1g0013/krp/v1/juan/0
+seq: 0
+front:
+  text: 欽定四庫全書經部七
+  hash: sha256:9b3ad78a068d370ed0a22a5815795ceda97dda23eb14dcbabe81faeb74005c0d
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR1g0013_WYG_000-1a, image: WYG0184/WYG0184-0245a.png}
+body:
+  text: 經說五經總義類提要臣等謹案經說七卷元熊朋來撰朋來字與可南昌人登宋咸淳十年進士仕元為福清縣判官事迹具元史儒林傳朋來之學恪守宋人故易亦言先天後天河圖洛書書亦言洪範錯簡詩亦不主小序春秋亦不主三傳蓋當時老師宿儒相傳如是門户所限弗敢尺寸踰也惠棟九經古義詆其論大學親民一條不知親新通用本馬鄭之解金縢為夏蟲之見又詆其論言乃歡一條不考史記魯世家所引無逸及裴駰集解所引鄭注論周禮樂師臯字與大祝臯字不考臯告嘷三字相同乃謂鄭氏先後異讀均為妄下雌黃蓋於古義古音亦多所出入然其書發明義理論頗醇正於禮經尤疏證明白在宋學之中亦可謂切實不支矣寸有所長固無妨録備一家也乾隆四十六年五月恭校上總纂官臣紀昀臣陸錫熊臣孫士毅總校官臣陸費墀
+  hash: sha256:2b8cfd6b76daac734979ade7bf6609854aac37dcc30af4ece9249924d8bffbe6
+metadata:
+  title: 經說
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:18:53.676274'
+  juan_title: 提要
+  source:
+    repository: kanripo
+    path: KR1g0013/KR1g0013_000.txt
+hash: sha256:03aa161a98ff6329547551461ad6f1cc4ee47161f9102735a65a87d66fc39044
