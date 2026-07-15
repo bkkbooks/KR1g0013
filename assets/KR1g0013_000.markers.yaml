@@ -56,6 +56,7 @@ markers:
       ', id: KR1g0013_krp_000-bkkkrnewl9}
   - {type: line-break, offset: 94, content: '', id: KR1g0013_WYG_000-1b01}
   - {type: indent, offset: 94, content: 　　　　, id: KR1g0013_krp_000-bkkind9}
+  - {type: substitution, offset: 94, original: 葢, replacement: 蓋, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19539}}
   - {type: 'kr:newline', offset: 111, content: '
 
       ', id: KR1g0013_krp_000-bkkkrnewl10}
@@ -71,6 +72,7 @@ markers:
       ', id: KR1g0013_krp_000-bkkkrnewl12}
   - {type: line-break, offset: 145, content: '', id: KR1g0013_WYG_000-1b04}
   - {type: indent, offset: 145, content: 　　　　, id: KR1g0013_krp_000-bkkind12}
+  - {type: substitution, offset: 154, original: 讙, replacement: 歡, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16430}}
   - {type: 'kr:newline', offset: 162, content: '
 
       ', id: KR1g0013_krp_000-bkkkrnewl13}
@@ -86,6 +88,8 @@ markers:
       ', id: KR1g0013_krp_000-bkkkrnewl15}
   - {type: line-break, offset: 196, content: '', id: KR1g0013_WYG_000-1b07}
   - {type: indent, offset: 196, content: 　　　　, id: KR1g0013_krp_000-bkkind15}
+  - {type: substitution, offset: 211, original: 黄, replacement: 黃, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20825}}
+  - {type: substitution, offset: 212, original: 葢, replacement: 蓋, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19539}}
   - {type: 'kr:newline', offset: 213, content: '
 
       ', id: KR1g0013_krp_000-bkkkrnewl16}
@@ -142,4 +146,4 @@ markers:
 
       ', id: KR1g0013_krp_000-bkkkrnewl23}
   back: []
-hash: sha256:1b0f5ceb54d665284ffe594b0c65a1748a5133a30c914342c40eb008dc949eda
+hash: sha256:9bd71fd7061e279abc8903909467d2bad02688c906b5d585f539fd605bf4983b
